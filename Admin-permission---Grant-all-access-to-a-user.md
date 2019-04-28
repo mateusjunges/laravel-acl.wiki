@@ -1,6 +1,6 @@
 # Super admin permission
 You may provide a `super-admin` permission or group for users who might have totally access to your application.
-But, add all the system permissions to a `admin` role it time consuming and laborious.
+But, add all the system permissions to a `admin` role is time consuming and laborious.
 
 ## Gate before
 
