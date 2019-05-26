@@ -39,4 +39,4 @@ class AuthServiceProvider extends ServiceProvider
 }
 ```
 
-If the before callback returns a non-null result that result will be considered the result of the check.
+If the `before` callback returns a non-null result that result will be considered the result of the check.
